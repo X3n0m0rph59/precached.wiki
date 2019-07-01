@@ -1,5 +1,3 @@
-# Configuration best practices
-
 _Preliminary draft_
 
 ## Memory Thresholds
