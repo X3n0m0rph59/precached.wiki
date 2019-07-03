@@ -23,7 +23,7 @@ Precached
 ## `mlock()` my desktop working set
 
 The so called "desktop working set" consists of binaries and data files, that are used by your desktop environment.
-If one could tell the OS kernel to not evict these pages, the system would not be sluggish any more, e.g.: after a backup cronjop ran.
+If one could tell the OS kernel to not evict these pages, the system would not be sluggish any more, e.g.: after a backup cronjob ran.
 
 ## Readahead into page cache without `mlock()`
 * Explain circumstances...
