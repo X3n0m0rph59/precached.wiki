@@ -11,3 +11,4 @@ Fill up to this amount (percentage) of memory, then pause offline-prefetching.
 
 ### `available_mem_lower_threshold`
 Fall back to this amount (percentage), in case `available_mem_critical_threshold` was reached.
+If the amount (percentage) of system memory in use is below `available_mem_lower_threshold`, initiate offline prefetching.
